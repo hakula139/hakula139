@@ -45,7 +45,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
   - Reusable GitHub Actions workflows (CI, OIDC binary caching, releases, Renovate) paired with shared Nix devShells, typed Nushell tooling, pre-commit / linter presets, and a locked package catalog.
 
-### Web Engineering
+### Full-Stack & Web Engineering
 
 - **[HAKULA†CHANNEL][Blog]** — Personal site built on a self-authored static and edge stack.
 
