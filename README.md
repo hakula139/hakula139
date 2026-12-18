@@ -36,9 +36,10 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
   - [Colmena and disko deployments][nixos-config architecture] with CI-to-deploy derivation checks, Tailscale remote builders, and a self-hosted OIDC binary cache.
   - Powering [10+ hardened self-hosted services][nixos-config services] with encrypted `sops-nix` secrets and automated recipient auditing.
 
-- **[agents.nix]** — Declarative Home Manager and `nix-darwin` modules for multi-harness coding agent setups.
+- **[agents.nix]** — Declarative multi-harness orchestration layer for AI coding agents via Home Manager and `nix-darwin`.
 
-  - Eval-time validated permission policies, capability-based model routing, Nushell hooks, runtime-only secret paths, and [shared skills][plugins].
+  - Shares one configuration across Claude Code, Codex, `oxide-code`, OMP, and Antigravity with profile / provider switching, capability-based model routing, and [role-based multi-agent orchestration][agent company].
+  - Eval-time validated permission policies, Nushell hooks, runtime-only secret paths, and [shared skills][plugins].
 
 - **[devkit]** & **[flake-catalog]** — DRY, org-wide engineering presets and package catalog shared across 20+ repos.
 
@@ -96,6 +97,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 [nixos-config architecture]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
 [nixos-config services]: https://github.com/hakulab/nixos-config/tree/main/modules/nixos
 [agents.nix]: https://github.com/hakulab/agents.nix
+[agent company]: https://github.com/hakulab/agents.nix/blob/main/docs/agent-company.md
 [plugins]: https://github.com/hakulab/plugins
 [devkit]: https://github.com/hakulab/devkit
 [flake-catalog]: https://github.com/hakulab/flake-catalog
