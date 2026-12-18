@@ -4,67 +4,62 @@
 
 [Blog] · [LinkedIn] · [Email]
 
-[![wakatime](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg)](https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737)
+[![wakatime][WakaTime badge]][WakaTime profile]
 
 </div>
 
-- :briefcase: Core Engineer @ **[JQ Investments]** since May 2024.
-- :briefcase: Former Backend Developer @ **TiMi, Tencent** (2021–2024).
-- :mortar_board: **BSc, Computer Science ([Honors]), Fudan University** (2018–2022).
-- :memo: I write articles on **[HAKULA†CHANNEL][Blog]**. Learn more about my background and interests on my [about page][about me].
+- :briefcase: Core Engineer @ **[JQ Investments]** since May 2024 · quantitative data infrastructure, internal platforms, and AI engineering tooling.
+- :briefcase: Former C++ Game Server Engineer @ **TiMi, Tencent** (2021–2024) · *[Assassin's Creed Jade]*, *[DreamStar]*, and TiMi Best New Talent Award 2022.
+- :mortar_board: **BSc, Computer Science ([Honors]), Fudan University** (2018–2022) · **#34 CPhO** First Prize, tied #15 in Shanghai.
+- :memo: I write on **[HAKULA†CHANNEL][Blog]**. See my [about page][about me] for more.
 - :speech_balloon: Reach me via **[Email]**, **[Telegram]**, or **WeChat** (`hakula_1234567`).
 
 ## Selected projects
 
-You can find my open-source projects at **[Hakula Lab]**.
+Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakula Attic]**.
 
-- **[oxide-code]**: Yet another coding agent, written in Rust.
+### AI Agent Engineering
 
-- **[HAKULA†CHANNEL][Blog]**: My personal blog, built from scratch with my own static site generator and theme.
+- **[oxide-code]** — Minimal, everything-as-a-plugin coding agent harness in Rust.
 
-  - **[kiln]**: A static site generator written in Rust.
-  - **[IgnIt]**: A glassmorphism theme for kiln, inspired by Hugo LoveIt.
+  - Full replaceability across a language-agnostic, [out-of-process JSON-RPC 2.0 boundary][oxide-code protocol] running core tools, compaction, guardrails, and memory as swappable plugins.
+  - Projects familiar concepts like `CLAUDE.md`, rules, skills, hooks, subagents, and agent teams onto [six orthogonal primitives][oxide-code principles]: Context Unit, Tool, Lifecycle Hook, Execution Profile, Session / Agent Lifecycle, and Plugin Protocol.
+  - Lightweight [~14 MiB native binary][oxide-code performance] with sub-10 ms startup, zero telemetry, read-only XDG config, prompt-cache byte stability, and non-destructive SQLite session trees.
 
-- **[nixos-config]**: My [Nix] configuration for servers, workstations, and development containers.
+### Declarative Nix & DevOps
 
-  - **[agents.nix]**: Declarative Home Manager modules for coding agents and their tooling.
+- **[nixos-config]** — Unified flake managing NixOS servers, macOS and WSL workstations, and air-gapped Docker dev containers.
+
+  - [Colmena and disko deployments][nixos-config architecture] with CI-to-deploy derivation checks, Tailscale remote builders, and a self-hosted OIDC binary cache.
+  - Encrypted `sops-nix` secrets with automated recipient auditing and zero store leaks.
+
+- **[agents.nix]** — Declarative Home Manager and `nix-darwin` modules for multi-harness coding agent setups.
+
+  - Eval-time validated permission policies, capability-based model routing, Nushell hooks, runtime-only secret paths, and [shared skills][plugins].
+
+- **[devkit]** & **[flake-catalog]** — Shared repository governance and package supply chain.
+
+  - Locked Nix devShells, typed Nushell tooling, unified pre-commit gates, reusable OIDC release workflows, and a locked package catalog.
+
+### Full-Stack & Edge Web
+
+- **[HAKULA†CHANNEL][Blog]** — Personal site built on a self-authored static and edge stack.
+
+  - **[kiln]**: Rust static site generator with transactional builds, nested Markdown directives, CSS / JS / HTML minification, WebP LQIP pipelines, and WebSocket live reload.
+  - **[IgnIt]**: Tailwind CSS v4 glassmorphism theme with semantic design tokens, content-gated asset loading, and CJK typography.
+  - **[twikoo-api-worker]** & **[b2-worker]**: Cloudflare Workers edge services for D1 / R2 comments and zero-egress Backblaze B2 proxying.
 
 ## Technologies
 
-<div align="center">
-
-### Programming Languages
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skill-icons.hakula.xyz/api/icons?i=cpp%2Crust%2Cpython%2Cts%2Cgo%2Cnix%2Cbash&amp;theme=dark&amp;titles=true" />
-  <img src="https://skill-icons.hakula.xyz/api/icons?i=cpp%2Crust%2Cpython%2Cts%2Cgo%2Cnix%2Cbash&amp;theme=light&amp;titles=true" alt="C++, Rust, Python, TypeScript, Go, Nix, Bash" width="380" />
-</picture>
-
-### Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skill-icons.hakula.xyz/api/icons?i=vue%2Ctailwindcss%2Cnodejs%2Cmysql%2Cduckdb%2Cmongodb%2Credis%2Celasticsearch%2Ccmake%2Cdocker%2Cpodman%2Ckubernetes%2Cnginx%2Ccloudflare%2Cgithub%2Cgitlab%2Cprometheus%2Cgrafana&amp;perline=9&amp;theme=dark&amp;titles=true" />
-  <img src="https://skill-icons.hakula.xyz/api/icons?i=vue%2Ctailwindcss%2Cnodejs%2Cmysql%2Cduckdb%2Cmongodb%2Credis%2Celasticsearch%2Ccmake%2Cdocker%2Cpodman%2Ckubernetes%2Cnginx%2Ccloudflare%2Cgithub%2Cgitlab%2Cprometheus%2Cgrafana&amp;perline=9&amp;theme=light&amp;titles=true" alt="Vue, Tailwind CSS, Node.js, MySQL, DuckDB, MongoDB, Redis, Elasticsearch, CMake, Docker, Podman, Kubernetes, Nginx, Cloudflare, GitHub, GitLab CI/CD, Prometheus, Grafana" width="490" />
-</picture>
-
-### Development Environment
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skill-icons.hakula.xyz/api/icons?i=claude%2Cchatgpt%2Cgemini%2Czed%2Ccursor%2Cnixos%2Capple&amp;theme=dark&amp;titles=true" />
-  <img src="https://skill-icons.hakula.xyz/api/icons?i=claude%2Cchatgpt%2Cgemini%2Czed%2Ccursor%2Cnixos%2Capple&amp;theme=light&amp;titles=true" alt="Claude, GPT, Gemini, Zed, Cursor, Nix / NixOS, macOS" width="380" />
-</picture>
-
-</div>
+- **Languages**: C++, Rust, Python, TypeScript, Nix, Nushell.
+- **AI Engineering**: CLI-first agent harnesses, context & prompt-cache engineering, deterministic permission boundaries, declarative multi-agent workflows.
+- **Data & Storage**: Apache Arrow, Parquet, DuckDB, PostgreSQL.
+- **Infrastructure & DevOps**: Nix / NixOS, Kubernetes, Docker, Cloudflare Workers, Prometheus, Grafana.
+- **Web**: Vue, Tailwind CSS.
 
 ## Activity
 
 <div align="center">
-
-![A snake eating Hakula's GitHub contribution graph][Contribution snake dark]
-![A snake eating Hakula's GitHub contribution graph][Contribution snake light]
-
-[![Hakula's GitHub trophies][GitHub trophies dark]][GitHub trophies link dark]
-[![Hakula's GitHub trophies][GitHub trophies light]][GitHub trophies link light]
 
 [![Hakula's GitHub activity][GitHub activity dark]][GitHub activity link dark]
 [![Hakula's GitHub activity][GitHub activity light]][GitHub activity link light]
@@ -76,27 +71,32 @@ You can find my open-source projects at **[Hakula Lab]**.
 [Blog]: https://hakula.xyz
 [LinkedIn]: https://www.linkedin.com/in/hakula
 [Email]: mailto:i@hakula.xyz
+[WakaTime badge]: https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg
+[WakaTime profile]: https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737
 
 [JQ Investments]: https://www.jqinvestments.com
+[Assassin's Creed Jade]: https://www.assassinscreedjade.com
+[DreamStar]: https://ymzx.qq.com
 [Honors]: https://cs.fudan.edu.cn/15/97/c24752a267671/page.htm
 [about me]: https://hakula.xyz/about-me/
 [Telegram]: https://t.me/hakulaTG
 
 [Hakula Lab]: https://github.com/hakulab
+[Hakula Attic]: https://github.com/hakulattic
 [oxide-code]: https://github.com/hakulab/oxide-code
+[oxide-code protocol]: https://github.com/hakulab/oxide-code/blob/main/docs/reference/plugins/protocol.md
+[oxide-code principles]: https://github.com/hakulab/oxide-code/blob/main/docs/architecture/principles.md
+[oxide-code performance]: https://github.com/hakulab/oxide-code/blob/main/docs/reference/core/performance.md
+[nixos-config]: https://github.com/hakulab/nixos-config
+[nixos-config architecture]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
+[agents.nix]: https://github.com/hakulab/agents.nix
+[plugins]: https://github.com/hakulab/plugins
+[devkit]: https://github.com/hakulab/devkit
+[flake-catalog]: https://github.com/hakulab/flake-catalog
 [kiln]: https://github.com/hakulab/kiln
 [IgnIt]: https://github.com/hakulab/IgnIt
-[nixos-config]: https://github.com/hakulab/nixos-config
-[Nix]: https://nixos.org/
-[agents.nix]: https://github.com/hakulab/agents.nix
-
-[Contribution snake dark]: https://raw.githubusercontent.com/hakula139/hakula139/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only
-[Contribution snake light]: https://raw.githubusercontent.com/hakula139/hakula139/output/github-contribution-grid-snake.svg#gh-light-mode-only
-
-[GitHub trophies link dark]: https://github.com/ryo-ma/github-profile-trophy#gh-dark-mode-only
-[GitHub trophies link light]: https://github.com/ryo-ma/github-profile-trophy#gh-light-mode-only
-[GitHub trophies dark]: https://github-profile-trophy.hakula.xyz/?username=hakula139&repo-owners=hakulab,hakulattic&theme=darkhub&column=5&no-frame=true&no-bg=true#gh-dark-mode-only
-[GitHub trophies light]: https://github-profile-trophy.hakula.xyz/?username=hakula139&repo-owners=hakulab,hakulattic&theme=flat&column=5&no-frame=true&no-bg=true#gh-light-mode-only
+[twikoo-api-worker]: https://github.com/hakulab/twikoo-api-worker
+[b2-worker]: https://github.com/hakulab/b2-worker
 
 [GitHub activity link dark]: https://github.com/hakula139?tab=repositories#gh-dark-mode-only
 [GitHub activity link light]: https://github.com/hakula139?tab=repositories#gh-light-mode-only
