@@ -44,7 +44,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
   - Locked Nix devShells, typed Nushell tooling, unified pre-commit gates, reusable OIDC release workflows, and a locked package catalog.
 
-### Full-Stack & Edge Web
+### Web Engineering
 
 - **[HAKULA†CHANNEL][Blog]** — Personal site built on a self-authored static and edge stack.
 
