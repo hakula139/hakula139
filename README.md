@@ -8,19 +8,10 @@
 
 </div>
 
-- :briefcase: **Core Engineer @ [JQ Investments]** (2024–present)
-
-  - Quantitative data infra, full-stack data and auth platforms, and AI engineering tooling.
-
-- :briefcase: **Former Game Server Engineer @ TiMi, Tencent** (2021–2024) · TiMi Best New Talent Award 2022
-
-  - *[Assassin's Creed Jade]*: C++ gameplay systems, Go service infra and observability, and Python DevOps / E2E testing.
-  - *[DreamStar]*: Java backend and automated stress testing.
-
+- :briefcase: **Core Engineer @ [JQ Investments]** (2024–present) · Quantitative data infra, full-stack data and auth platforms, and AI engineering tooling.
+- :briefcase: **Former Game Server Engineer @ TiMi, Tencent** (2021–2024) · *[Assassin's Creed Jade]* (C++, Go infra / observability, Python E2E), *[DreamStar]* (Java), TiMi Best New Talent Award 2022.
 - :mortar_board: **BSc, Computer Science ([Honors]), Fudan University** (2018–2022) · **#34 CPhO** First Prize, tied #15 in Shanghai.
-
 - :memo: I write on **[HAKULA†CHANNEL][Blog]**. See my [about page][about me] for more.
-
 - :speech_balloon: Reach me via **[Email]**, **[Telegram]**, or **WeChat** (`hakula_1234567`).
 
 ## Selected projects
