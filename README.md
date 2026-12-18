@@ -34,7 +34,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 - **[nixos-config]** — Unified flake managing NixOS servers, macOS and WSL workstations, and air-gapped Docker dev containers.
 
   - [Colmena and disko deployments][nixos-config architecture] with CI-to-deploy derivation checks, Tailscale remote builders, and a self-hosted OIDC binary cache.
-  - Encrypted `sops-nix` secrets with automated recipient auditing and zero store leaks.
+  - Hardened systemd services and encrypted `sops-nix` secrets with automated recipient auditing.
 
 - **[agents.nix]** — Declarative Home Manager and `nix-darwin` modules for multi-harness coding agent setups.
 
