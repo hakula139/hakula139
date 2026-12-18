@@ -14,7 +14,7 @@
 - :briefcase: **Former Game Server Engineer @ TiMi, Tencent** (2021–2024) · *[Assassin's Creed Jade]* (C++, Go infra / observability, Python E2E), *[DreamStar]* (Java), TiMi Best New Talent Award 2022.
 - :mortar_board: **BSc, Computer Science ([Honors]), Fudan University** (2018–2022).
 - :trophy: **No. 2 High School of ECNU**, Basic Science Experimental Class (2015–2018) · **#34 CPhO** 1st Prize, tied #15 in Shanghai.
-- :memo: Writing on **[HAKULA†CHANNEL][Blog]** · More on my [about page][about me].
+- :memo: Writing on **[HAKULA†CHANNEL][Blog]** · More on my [about page].
 - :speech_balloon: Reach me via **[Email]**, **[Telegram]**, or **[WeChat]** (`hakula_1234567`).
 
 ## Selected projects
@@ -81,7 +81,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 [Assassin's Creed Jade]: https://www.assassinscreedjade.com
 [DreamStar]: https://ymzx.qq.com
 [Honors]: https://cs.fudan.edu.cn/15/97/c24752a267671/page.htm
-[about me]: https://hakula.xyz/about-me/
+[about page]: https://hakula.xyz/about-me/
 [Telegram]: https://t.me/hakulaTG
 [WeChat]: https://hakula.xyz/assets/images/social/wechat.webp
 
