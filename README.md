@@ -38,7 +38,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
 - **[agents.nix]** — Declarative multi-harness orchestration layer for AI coding agents via Home Manager and `nix-darwin`.
 
-  - Shares one configuration across Claude Code, Codex, `oxide-code`, OMP, and Antigravity with profile / provider switching, capability-based model routing, and [role-based multi-agent orchestration][agent company].
+  - Shares one configuration across Claude Code, Codex, Antigravity, OMP, and Oxide Code with profile / provider switching, capability-based model routing, and [role-based multi-agent orchestration][agent company].
   - Eval-time validated permission policies, Nushell hooks, runtime-only secret paths, and [shared skills][plugins].
 
 - **[devkit]** & **[flake-catalog]** — DRY, org-wide engineering presets and package catalog shared across 20+ repos.
