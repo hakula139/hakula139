@@ -55,7 +55,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
 ## Technologies
 
-- **Languages**: C++, Rust, Python, TypeScript, Nix, Nushell.
+- **Languages**: C++, Python, TypeScript, Rust, Nix, Nushell.
 - **AI Engineering**: CLI-first agent harnesses, context & prompt-cache engineering, deterministic permission boundaries, declarative multi-agent workflows.
 - **Data & Storage**: Apache Arrow, Parquet, DuckDB, PostgreSQL.
 - **Infrastructure & DevOps**: Nix / NixOS, Kubernetes, GitOps, Docker, Cloudflare Workers, Prometheus, Grafana.
