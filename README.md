@@ -58,7 +58,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 - **Languages**: C++, Python, TypeScript, Rust, Nix, Nushell
 - **AI Engineering**: CLI-first harness engineering, multi-agent orchestration, memory systems, agent evaluation
 - **Data & Storage**: Apache Arrow, Parquet, DuckDB, PostgreSQL
-- **Infra & DevOps**: Docker, Kubernetes, GitOps, Nix / NixOS, Cloudflare Workers, Prometheus, Grafana
+- **Infra & DevOps**: Docker, Kubernetes, GitOps, Prometheus, Grafana, Nix / NixOS, Cloudflare Workers
 - **Web**: Vue, Tailwind CSS
 
 ## Activity
