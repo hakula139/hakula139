@@ -8,7 +8,7 @@
 
 </div>
 
-- :briefcase: Core Engineer @ **[JQ Investments]** since May 2024 · quantitative data infrastructure, internal platforms, and AI engineering tooling.
+- :briefcase: Core Engineer @ **[JQ Investments]** since May 2024 · quantitative data infra, full-stack data and auth platforms, and AI engineering tooling.
 - :briefcase: Former C++ Game Server Engineer @ **TiMi, Tencent** (2021–2024) · *[Assassin's Creed Jade]*, *[DreamStar]*, and TiMi Best New Talent Award 2022.
 - :mortar_board: **BSc, Computer Science ([Honors]), Fudan University** (2018–2022) · **#34 CPhO** First Prize, tied #15 in Shanghai.
 - :memo: I write on **[HAKULA†CHANNEL][Blog]**. See my [about page][about me] for more.
