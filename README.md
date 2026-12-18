@@ -49,7 +49,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
 - **[HAKULA†CHANNEL][Blog]** — Personal site built on a self-authored static and edge stack.
 
-  - **[kiln]**: Rust static site generator with transactional builds, nested Markdown directives, CSS / JS / HTML minification, WebP LQIP pipelines, and WebSocket live reload.
+  - **[kiln]**: Rust static site generator built for CJK technical writing, featuring [Pandoc attributes and nestable, data-driven `:::` directives][kiln syntax], page-bundle CSS / Tailwind, content-hashed assets, and WebP LQIP placeholders.
   - **[IgnIt]**: Tailwind CSS v4 glassmorphism theme with semantic design tokens, content-gated asset loading, and CJK typography.
   - **[twikoo-api-worker]** & **[b2-worker]**: Cloudflare Workers edge services for D1 / R2 comments and zero-egress Backblaze B2 proxying.
 
@@ -102,6 +102,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 [devkit]: https://github.com/hakulab/devkit
 [flake-catalog]: https://github.com/hakulab/flake-catalog
 [kiln]: https://github.com/hakulab/kiln
+[kiln syntax]: https://github.com/hakulab/kiln/blob/main/docs/syntax.md
 [IgnIt]: https://github.com/hakulab/IgnIt
 [twikoo-api-worker]: https://github.com/hakulab/twikoo-api-worker
 [b2-worker]: https://github.com/hakulab/b2-worker
