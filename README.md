@@ -40,9 +40,9 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
   - Eval-time validated permission policies, capability-based model routing, Nushell hooks, runtime-only secret paths, and [shared skills][plugins].
 
-- **[devkit]** & **[flake-catalog]** — Shared repository governance and package supply chain.
+- **[devkit]** & **[flake-catalog]** — DRY, org-wide engineering presets and package catalog shared across 20+ repos.
 
-  - Locked Nix devShells, typed Nushell tooling, unified pre-commit gates, reusable OIDC release workflows, and a locked package catalog.
+  - Reusable GitHub Actions workflows (CI, OIDC binary caching, releases, Renovate) paired with shared Nix devShells, typed Nushell tooling, pre-commit / linter presets, and a locked package catalog.
 
 ### Web Engineering
 
