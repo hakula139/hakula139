@@ -26,7 +26,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 - **[oxide-code]** — Minimal, everything-as-a-plugin coding agent harness in Rust.
 
   - Built for fast-moving AI workflows where monolithic harnesses accumulate legacy weight: core tools, compaction, guardrails, and memory all run across a language-agnostic, [out-of-process JSON-RPC 2.0 boundary][oxide-code protocol] so every layer can be swapped independently.
-  - Projects familiar harness concepts like `AGENTS.md`, skills, slash commands, modes, hooks, subagents, agent teams, and more onto [six orthogonal primitives][oxide-code principles]: Context Unit, Tool, Lifecycle Hook, Execution Profile, Session / Agent Lifecycle, and Plugin Protocol.
+  - Projects fragmented harness concepts like `AGENTS.md`, skills, slash commands, modes, hooks, subagents, agent teams, and more onto [six orthogonal primitives][oxide-code principles]: Context Unit, Tool, Lifecycle Hook, Execution Profile, Session / Agent Lifecycle, and Plugin Protocol.
   - Lightweight [~14 MiB native binary][oxide-code performance] with sub-10 ms startup, zero telemetry, read-only XDG config, prompt-cache byte stability, and non-destructive SQLite session trees.
 
 ### Declarative Nix & DevOps
