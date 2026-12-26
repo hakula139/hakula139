@@ -65,18 +65,21 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
 <div align="center">
 
+[![Hakula's coding activity over the last seven days][Wakapi weekly dark]][Wakapi link dark]
+[![Hakula's coding activity over the last seven days][Wakapi weekly light]][Wakapi link light]
+[![Hakula's all-time coding activity][Wakapi all-time dark]][Wakapi link dark]
+[![Hakula's all-time coding activity][Wakapi all-time light]][Wakapi link light]
+
 [![Hakula's GitHub activity][GitHub activity dark]][GitHub activity link dark]
 [![Hakula's GitHub activity][GitHub activity light]][GitHub activity link light]
-[![Hakula's coding activity over the last seven days][WakaTime activity dark]][WakaTime activity link dark]
-[![Hakula's coding activity over the last seven days][WakaTime activity light]][WakaTime activity link light]
 
 </div>
 
 [Blog]: https://hakula.xyz
 [LinkedIn]: https://www.linkedin.com/in/hakula
 [Email]: mailto:i@hakula.xyz
-[WakaTime badge]: https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg
-[WakaTime profile]: https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737
+[WakaTime badge]: https://wakapi.hakula.xyz/api/badge/Hakula/interval:any?label=wakatime
+[WakaTime profile]: #activity
 
 [JQ Investments]: https://www.jqinvestments.com
 [Assassin's Creed Jade]: https://www.assassinscreedjade.com
@@ -107,12 +110,14 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 [twikoo-api-worker]: https://github.com/hakulab/twikoo-api-worker
 [b2-worker]: https://github.com/hakulab/b2-worker
 
+[Wakapi link dark]: https://wakapi.hakula.xyz#gh-dark-mode-only
+[Wakapi link light]: https://wakapi.hakula.xyz#gh-light-mode-only
+[Wakapi weekly dark]: https://github-stats.hakula.xyz/api/wakatime?username=Hakula&api_domain=wakapi.hakula.xyz&range=last_7_days&theme=github_dark&bg_color=00000000&hide_border=true&disable_animations=true&layout=compact&langs_count=8&hide=Unknown,Text&card_width=420&custom_title=This%20week%20I%20spent%20my%20time%20on#gh-dark-mode-only
+[Wakapi weekly light]: https://github-stats.hakula.xyz/api/wakatime?username=Hakula&api_domain=wakapi.hakula.xyz&range=last_7_days&theme=default&bg_color=00000000&hide_border=true&disable_animations=true&layout=compact&langs_count=8&hide=Unknown,Text&card_width=420&custom_title=This%20week%20I%20spent%20my%20time%20on#gh-light-mode-only
+[Wakapi all-time dark]: https://github-stats.hakula.xyz/api/wakatime?username=Hakula&api_domain=wakapi.hakula.xyz&range=all_time&theme=github_dark&bg_color=00000000&hide_border=true&disable_animations=true&layout=compact&langs_count=8&hide=Unknown,Text&card_width=420&custom_title=All-time%20coding%20activity#gh-dark-mode-only
+[Wakapi all-time light]: https://github-stats.hakula.xyz/api/wakatime?username=Hakula&api_domain=wakapi.hakula.xyz&range=all_time&theme=default&bg_color=00000000&hide_border=true&disable_animations=true&layout=compact&langs_count=8&hide=Unknown,Text&card_width=420&custom_title=All-time%20coding%20activity#gh-light-mode-only
+
 [GitHub activity link dark]: https://github.com/hakula139?tab=repositories#gh-dark-mode-only
 [GitHub activity link light]: https://github.com/hakula139?tab=repositories#gh-light-mode-only
 [GitHub activity dark]: https://github-stats.hakula.xyz/api?username=hakula139&repo_owners=hakulab,hakulattic&theme=github_dark&bg_color=00000000&hide_border=true&show_icons=true&disable_animations=true&count_private=true&card_width=420#gh-dark-mode-only
 [GitHub activity light]: https://github-stats.hakula.xyz/api?username=hakula139&repo_owners=hakulab,hakulattic&theme=default&bg_color=00000000&hide_border=true&show_icons=true&disable_animations=true&count_private=true&card_width=420#gh-light-mode-only
-
-[WakaTime activity link dark]: https://wakatime.com/@Hakula#gh-dark-mode-only
-[WakaTime activity link light]: https://wakatime.com/@Hakula#gh-light-mode-only
-[WakaTime activity dark]: https://github-stats.hakula.xyz/api/wakatime?username=Hakula&range=last_7_days&theme=github_dark&bg_color=00000000&hide_border=true&disable_animations=true&layout=compact&langs_count=10&card_width=420&custom_title=This%20week%20I%20spent%20my%20time%20on#gh-dark-mode-only
-[WakaTime activity light]: https://github-stats.hakula.xyz/api/wakatime?username=Hakula&range=last_7_days&theme=default&bg_color=00000000&hide_border=true&disable_animations=true&layout=compact&langs_count=10&card_width=420&custom_title=This%20week%20I%20spent%20my%20time%20on#gh-light-mode-only
