@@ -27,7 +27,7 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
   - Built for fast-moving AI workflows where monolithic harnesses accumulate legacy weight: core tools, compaction, guardrails, and memory all run across a language-agnostic, [out-of-process JSON-RPC 2.0 boundary][oxide-code protocol] so every layer can be swapped independently.
   - Consolidates 15+ fragmented features across Claude Code, Codex, and other harnesses (from `AGENTS.md`, skills, and workflows to modes, hooks, subagents, and agent teams) onto [6 orthogonal primitives][oxide-code principles].
-  - Lightweight [~14 MiB native binary][oxide-code performance] with < 10 ms startup, zero telemetry, opt-in local session daemon, [native ACP][oxide-code acp] and Nix flake support with read-only XDG config, and non-destructive SQLite session trees.
+  - Lightweight [~14 MiB native binary][oxide-code performance] with < 10 ms startup, zero telemetry, [native ACP][oxide-code acp] and Nix flake support with read-only XDG config, and non-destructive SQLite session trees.
 
 ### Declarative Nix & DevOps
 
