@@ -25,9 +25,9 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 
 - **[oxide-code]** — Minimal, everything-as-a-plugin coding agent harness in Rust.
 
-  - Built for fast-moving AI workflows where monolithic harnesses accumulate legacy weight: core tools, compaction, guardrails, and memory all run across a language-agnostic, [out-of-process JSON-RPC 2.0 boundary][oxide-code protocol] so every layer can be swapped independently.
+  - Built for fast-moving AI workflows where monolithic harnesses accumulate legacy weight: core tools, compaction, guardrails, memory, pluggable auth, and schedules all run across a language-agnostic, [out-of-process JSON-RPC 2.0 boundary][oxide-code protocol] so every layer can be swapped independently.
   - Consolidates 15+ fragmented features across Claude Code, Codex, and other harnesses (from `AGENTS.md`, skills, and workflows to modes, hooks, subagents, and agent teams) onto [6 orthogonal primitives][oxide-code principles].
-  - Lightweight [~14 MiB native binary][oxide-code performance] with < 10 ms startup, zero telemetry, [native ACP][oxide-code acp] and Nix flake support with read-only XDG config, and non-destructive SQLite session trees.
+  - Lightweight [~23 MiB native binary][oxide-code performance] with < 10 ms startup, zero telemetry, a [local session daemon][oxide-code daemon], [native ACP][oxide-code acp], [Nix flake][oxide-code nix] support, read-only XDG config, and [non-destructive SQLite session trees][oxide-code sessions].
 
 ### Declarative Nix & DevOps
 
@@ -95,7 +95,10 @@ Active projects live in **[Hakula Lab]**, and archived projects live in **[Hakul
 [oxide-code protocol]: https://ox.hakula.xyz/reference/plugins/protocol/
 [oxide-code principles]: https://ox.hakula.xyz/architecture/principles/
 [oxide-code performance]: https://ox.hakula.xyz/reference/core/performance/
+[oxide-code daemon]: https://ox.hakula.xyz/reference/core/daemon/
 [oxide-code acp]: https://ox.hakula.xyz/reference/extensions/acp/
+[oxide-code nix]: https://ox.hakula.xyz/guides/nix/
+[oxide-code sessions]: https://ox.hakula.xyz/reference/core/sessions/
 [nixos-config]: https://github.com/hakulab/nixos-config
 [nixos-config architecture]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
 [nixos-config services]: https://github.com/hakulab/nixos-config/tree/main/modules/nixos
